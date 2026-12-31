@@ -23,6 +23,10 @@ The two formulas are the same at a 5 % margin. They differ by one in some rows b
 
 ## Python
 
+```bash
+pip install survey-sample-size
+```
+
 ```python
 from sample_size import cochran, invitations, allocate, coverage
 
